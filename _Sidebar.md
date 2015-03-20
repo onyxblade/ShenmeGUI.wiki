@@ -1,3 +1,6 @@
 [概述](https://github.com/CicholGricenchos/ShenmeGUI/wiki/%E6%A6%82%E8%BF%B0)  
+[创建一个工程](https://github.com/CicholGricenchos/ShenmeGUI/wiki/%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%B7%A5%E7%A8%8B)  
 [控件](https://github.com/CicholGricenchos/ShenmeGUI/wiki/%E6%8E%A7%E4%BB%B6)  
-[事件](https://github.com/CicholGricenchos/ShenmeGUI/wiki/%E4%BA%8B%E4%BB%B6)
+[事件](https://github.com/CicholGricenchos/ShenmeGUI/wiki/%E4%BA%8B%E4%BB%B6)  
+[通用方法](https://github.com/CicholGricenchos/ShenmeGUI/wiki/%E9%80%9A%E7%94%A8%E6%96%B9%E6%B3%95)  
+[遇到的一些问题](https://github.com/CicholGricenchos/ShenmeGUI/wiki/%E9%81%87%E5%88%B0%E7%9A%84%E4%B8%80%E4%BA%9B%E9%97%AE%E9%A2%98)
